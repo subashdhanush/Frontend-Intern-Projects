@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="adminstyle.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>AdminPanel</h2>
+
+            <ul>
+                <li class="active">Dashboard</li>
+                <li>Users</li>
+                <li>Employees</li>
+                <li>Products</li>
+                <li>Orders</li>
+                <li>Settings</li>
+                <li>Logout</li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header>
+                <h2>Dashboard</h2>
+                <p>Welcome, Admin!</p>
+            </header>
+
+            <!-- Cards -->
+            <section class="cards">
+
+                <div class="card">
+                    <h3>Total Users</h3>
+                    <h1>1,250</h1>
+                    <p>Registered users</p>
+                </div>
+
+                <div class="card">
+                    <h3>Employees</h3>
+                    <h1>85</h1>
+                    <p>Active employees</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Orders</h3>
+                    <h1>450</h1>
+                    <p>Orders received</p>
+                </div>
+
+                <div class="card">
+                    <h3>Revenue</h3>
+                    <h1>₹75,000</h1>
+                    <p>Total earnings</p>
+                </div>
+
+            </section>
+
+            <!-- Recent Users -->
+            <section class="table-section">
+
+                <h2>Recent Users</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>John</td>
+                            <td>john@gmail.com</td>
+                            <td class="success">Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>David</td>
+                            <td>david@gmail.com</td>
+                            <td class="success">Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Peter</td>
+                            <td>peter@gmail.com</td>
+                            <td class="pending">Pending</td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>Samuel</td>
+                            <td>samuel@gmail.com</td>
+                            <td class="success">Active</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
